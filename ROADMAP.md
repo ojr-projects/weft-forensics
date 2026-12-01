@@ -9,6 +9,13 @@
 
 ---
 
+### Post-Chimera `CP0` / `CP1` Restructure (2026-12-01)
+- **Prune High-Confounder Retrospective Human cfDNA From `CP1`:** Drop retrospective human **`FinaleDB` cancer-vs-healthy** from `CP1` completely (high risk of null within-study `dd` + mappability vs-background trap, exactly as seen in `weft-chimera` `GSE292750`). Only evaluate human `FinaleDB` in Stage 2 if murine `Dnase1l3-/-` (`PRJNA842499`) first clears `> 5%` excess KL beyond 4-mers!
+- **Razor-Sharp 4-Arm `CP1`:** (1) **`NanoSeq` Shared-Baseline Verdict** (local `< 1 GB`, answers WEFT v1 mystery immediately!), (2) **GIAB `HG002` NIST Tier-1 (`umap k50 == 1.0` + RepeatMasker/homopolymer stratified) multi-platform FP vs TP + `F1R2/F2R1` + `DeepVariant` GQ residual audit** (stream raw BAMs on AWS spot; pull compact TSVs), (3) **Murine `Dnase1l3-/-` vs WT (`PRJNA842499`)** (genetic KO in identical kit), and (4) **`Petljak ΔUNG` (`PRJNA832427`) strictly via pre-registered 9-pair `--shape-subset`** (never an underpowered 435-pair scan!).
+- **`CP0` Lock:** Enforce `umap k50 == 1.0` + NIST high-conf BED + repeat matching + 1-line 3-mer baseline + exact `MDE_80%` on `Petljak ΔUNG` + live URL/throughput verification in `CP0`.
+
+---
+
 ## Stage 1 — Zero-Rust Fast-Kill Funnel (`CP0` → `CP1`)
 
 ### Checkpoint `CP0` — Design, 3-Way Locked Splits & Real-Genome Null-Oracle Lock
@@ -61,3 +68,4 @@
 
 ## Changelog
 - **2026-12-01:** Initialized repository from `WEFT/adventures/META_PLAN.md` & `docs/BLUEPRINT.md` (`CP0` ready).
+- **2026-12-01 (Post-Chimera Update):** Added 6 universal `META_PLAN.md` §3.7 safeguards (`CP0` `N`/`MDE_80%`, mappability/repeat/3-mer baselines, anti-saturation geometric gate, live download check, first-line vault guard) + track-specific `CP0`/`CP1` restructures.

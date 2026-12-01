@@ -2,6 +2,8 @@
 
 > **Mandatory Rule (`docs/META_PLAN.md` §3.3):** All three splits MUST be defined, generated deterministically, and SHA256-hashed during **`CP0`** *before* inspecting any positive discovery data. **`VAULT_FINAL` MUST remain untouched until `CP3` is explicitly signed off.**
 
+> **Post-Chimera `CP1` Scope Lock (2026-12-01):** Retrospective human `FinaleDB` cancer-vs-healthy is deferred out of `CP1`. All GIAB arms strictly enforce NIST high-conf BED + `umap k50 == 1.0` + repeat matching; `Petljak ΔUNG` is locked to pre-registered 9-pair `--shape-subset` with `CP0` `MDE_80%` computed upfront.
+
 ## Planned Split Architecture (Populate Exact Counts & Hashes at `CP0`)
 - **`DEV`:** `GIAB HG002` odd chroms; `FinaleDB` discovery studies; `PCAWG` discovery (already cached) + MDOR power table for all KOs.
 - **`VAL_DEV`:** `GIAB HG002` secondary chroms + internal cross-batch healthy `FinaleDB` splits for CP1–CP3 audit follow-ups.
