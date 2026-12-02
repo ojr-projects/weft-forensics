@@ -1,5 +1,7 @@
 # WEFT-Forensics
 
+> **STATUS (2026-12-02): `PARKED — FOLDED INTO weft-audit`.** See [`PARKED.md`](PARKED.md) for why this standalone track was parked and where its highest-value auditing benchmarks now live.
+
 **Cross-Platform Sequencing-Error Forensics, Resolving the SBS5 Shared-Baseline Mystery via `NanoSeq`, cfDNA Dual-Anchor Forensics & DNA Repair Branching**
 
 *Part of the broader [WEFT](https://github.com/ojr-projects/WEFT) (`v1.0.0`) research ecosystem. Initialized 2026-12-01 under the cross-model adversarial auditing Meta-Plan (`docs/META_PLAN.md`).*

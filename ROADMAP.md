@@ -1,5 +1,7 @@
 # Master Roadmap & Kill-Gate Registry — `WEFT-Forensics`
 
+> **STATUS (2026-12-02): `PARKED — FOLDED INTO weft-audit`.** See [`PARKED.md`](PARKED.md) for why this standalone track was parked and where its highest-value auditing benchmarks now live.
+
 > **State at 2026-12-01 (Read This First After Restart or Compaction):**
 > - **Phase:** Initial repository scaffold complete (`CP0` not yet started).
 > - **AUDIT_DEBT:** `GREEN` (see `AUDIT_STATE.md`).
